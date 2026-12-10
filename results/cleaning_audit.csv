@@ -1,0 +1,10 @@
+step,treatment,rows_before,rows_after,records_affected
+"1. Load bank-full.csv (';'-separated, header row)",Read as-is,45211,45211,0
+"2. Add row_id = file position (1..45,211)",Preserves the documented date order; used for the train/test split,45211,45211,45211
+3. Add inferred_year from month sequence in file order,Year is not in the source; inferred (see data_quality_checks.csv),45211,45211,45211
+4. Exact duplicate rows,Checked: none found; nothing removed,45211,45211,0
+"5. 'unknown' category labels (job, education, contact, poutcome)",Kept as an explicit category; not imputed or dropped,45211,45211,37369
+6. pdays = -1 sentinel (not previously contacted),Kept; workbook derives contacted_before and prev_outcome flags,45211,45211,36954
+7. poutcome 'unknown' but pdays >= 0,"Kept; grouped as 'No success' (contacted before, no recorded success)",45211,45211,5
+"8. Extreme values (balance, campaign, previous, duration)","Kept (plausible, see data_quality_report.md); analysed in bands",45211,45211,0
+9. duration (post-call information),Kept for the leakage check only; excluded from every targeting calculation,45211,45211,45211

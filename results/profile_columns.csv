@@ -1,0 +1,18 @@
+column,dtype,kind,rows,null_or_blank,unknown_label,distinct_values,min,median,mean,max,example_values
+age,int64,numeric,45211,0,0,77,18,39.0,40.936,95,58; 44; 33; 47
+job,object,categorical,45211,0,288,12,,,,,management; technician; entrepreneur; blue-collar
+marital,object,categorical,45211,0,0,3,,,,,married; single; divorced
+education,object,categorical,45211,0,1857,4,,,,,tertiary; secondary; unknown; primary
+default,object,categorical,45211,0,0,2,,,,,no; yes
+balance,int64,numeric,45211,0,0,7168,-8019,448.0,1362.272,102127,2143; 29; 2; 1506
+housing,object,categorical,45211,0,0,2,,,,,yes; no
+loan,object,categorical,45211,0,0,2,,,,,no; yes
+contact,object,categorical,45211,0,13020,3,,,,,unknown; cellular; telephone
+day,int64,numeric,45211,0,0,31,1,16.0,15.806,31,5; 6; 7; 8
+month,object,categorical,45211,0,0,12,,,,,may; jun; jul; aug
+duration,int64,numeric,45211,0,0,1573,0,180.0,258.163,4918,261; 151; 76; 92
+campaign,int64,numeric,45211,0,0,48,1,2.0,2.764,63,1; 2; 3; 5
+pdays,int64,numeric,45211,0,0,559,-1,-1.0,40.198,871,-1; 151; 166; 91
+previous,int64,numeric,45211,0,0,41,0,0.0,0.58,275,0; 3; 1; 4
+poutcome,object,categorical,45211,0,36959,4,,,,,unknown; failure; other; success
+y,object,categorical,45211,0,0,2,,,,,no; yes

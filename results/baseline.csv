@@ -1,0 +1,10 @@
+Baseline metric,Value,Definition
+Clients contacted (rows),45211.0,One row = one client contacted in a campaign
+Subscriptions,5289.0,Rows with y = yes
+Conversion rate (per client),0.11698480458295547,Subscriptions ÷ clients
+Recorded calls,124956.0,Sum of 'campaign' (calls in this campaign)
+Calls per client,2.763840658246887,Recorded calls ÷ clients
+Success rate per call,0.042326899068472104,Subscriptions ÷ recorded calls
+Calls per subscription,23.625638116846286,Recorded calls ÷ subscriptions
+Conversion rate CI low,0.11405468024851947,Wilson interval
+Conversion rate CI high,0.11998001095919116,Wilson interval

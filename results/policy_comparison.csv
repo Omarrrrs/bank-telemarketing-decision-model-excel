@@ -1,0 +1,4 @@
+Policy,Clients called,Share of clients,Calls,Share of recorded calls,Expected subscriptions,Share of subscriptions,Calls per subscription,Net value (€),"Net value per 1,000 listed clients (€)"
+"A. Call everyone, no cap",45211,1.0,124956,1.0,5289,1.0,23.625638116846286,-95880,-2120.7228329388863
+"B. Call everyone, with cap",45211,1.0,103800,0.8306924037261116,5036,0.9521648704859141,20.61159650516283,-15400,-340.6250691203468
+"C. Targeted cells, with cap",7061,0.1561788060427772,13799,0.11043087166682672,2254,0.4261675174891284,6.122005323868678,156405,3459.445710114795

@@ -1,0 +1,4 @@
+metric,value
+AUC of the cell ranking on 2010 rows,0.6501639701902078
+Share of 2010 subscriptions captured by the top X % (Assumptions),0.4397125218045627
+Conversion in 2010 vs 2008-2009,51.6% vs 9.2%

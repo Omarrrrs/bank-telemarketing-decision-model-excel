@@ -1,0 +1,3 @@
+Policy (hold-out rows only),Clients called,Share of clients,Calls,Expected subscriptions,Share of subscriptions,Net value (€),"Net value per 1,000 listed clients (€)"
+"A. Call everyone, no cap",13563,1.0,37596,1559,1.0,-32080,-2365.2584236525845
+"C. Cells chosen on training rows, with cap",2092,0.15424316154243162,4077,641,0.4111610006414368,43715,3223.1069822310697

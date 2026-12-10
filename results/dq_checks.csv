@@ -1,0 +1,18 @@
+Check,Result,Expected,Status,Comment
+Rows in Data,45211,45211,Pass,Matches bank-names.txt and UCI page
+Subscriptions (y = yes),5289,5289,Pass,"Matches the 5,289 successes in Moro, Laureano and Cortez (2011)"
+pdays = -1 (never contacted before),36954,36954,Pass,"Sentinel, not a number of days"
+pdays = -1 but previous > 0,0,0,Pass,Sentinel consistent with 'previous'
+pdays >= 0 but previous = 0,0,0,Pass,Sentinel consistent with 'previous'
+poutcome recorded but pdays = -1,0,0,Pass,Consistent
+poutcome 'unknown' but contacted before,5,5,Pass,Kept; grouped as 'No success'
+duration = 0 seconds,3,3,Pass,All three have y = no (as documented)
+duration = 0 and y = yes,0,0,Pass,Documented edge case holds
+Negative average balance,3766,3766,Pass,Plausible (overdrawn); kept
+Age outside 18-95,0,0,Pass,Plausible adult range
+campaign < 1,0,0,Pass,"Includes the last contact, so at least 1"
+Rows in Train split,31648,31648,Pass,row_id mod 10 < 7
+Every row falls in exactly one target cell,45211,45211,Pass,18 cells cover the file
+Segment blocks each sum to the total,Pass,Pass,Pass,See Segments sheet
+Cell Calls: clients reaching call 1,45211,45211,Pass,Every client makes call 1
+Cell Calls: subscriptions on calls 1-20 + later,5289,5289,Pass,Matches total subscriptions

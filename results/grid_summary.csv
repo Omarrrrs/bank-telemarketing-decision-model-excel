@@ -1,0 +1,5 @@
+metric,value
+Cost/value combinations in each grid,81.0
+Combinations where policy C is worth at least as much as calling everyone (grid E ≥ 0),77.0
+Lowest share of clients worth calling (grid C),0.0334210700935613
+Highest share of clients worth calling (grid C),1.0

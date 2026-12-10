@@ -1,0 +1,282 @@
+area,metric,workbook,pandas,scaled_difference,tolerance,passed
+Inputs,Active cost per call,5,5.0,0.0,1e-07,True
+Inputs,Active value per subscription,100,100.0,0.0,1e-07,True
+Inputs,Critical value z,1.9599639845400536,1.959963984540054,2.265802909405385e-16,1e-07,True
+Q1 baseline,Clients contacted (rows),45211.0,45211,0.0,1e-09,True
+Q1 baseline,Subscriptions,5289.0,5289,0.0,1e-09,True
+Q1 baseline,Conversion rate (per client),0.11698480458295547,0.11698480458295547,0.0,1e-09,True
+Q1 baseline,Recorded calls,124956.0,124956,0.0,1e-09,True
+Q1 baseline,Calls per client,2.763840658246887,2.763840658246887,0.0,1e-09,True
+Q1 baseline,Success rate per call,0.042326899068472104,0.042326899068472104,0.0,1e-09,True
+Q1 baseline,Calls per subscription,23.625638116846286,23.625638116846286,0.0,1e-09,True
+Q1 baseline,Conversion rate CI low,0.11405468024851947,0.11405468024851946,1.3877787807814457e-17,1e-07,True
+Q1 baseline,Conversion rate CI high,0.11998001095919116,0.11998001095919116,0.0,1e-07,True
+Q1 call number,Clients reaching call k (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Subscribed on call k (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Success rate of call k (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Wilson CI low (20 values; largest relative difference),0.048116179221609684,0.04811617922160969,6.938893903907228e-18,1e-07,True
+Q1 call number,Wilson CI high (20 values; largest relative difference),0.044025251280732,0.04402525128073201,6.938893903907228e-18,1e-07,True
+Q1 call number,Clients with exactly k calls (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Cumulative share of subscriptions (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Success rate of call k in 2008 (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Success rate of call k in 2009 (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Success rate of call k in 2010 (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Expected value of call k (€) (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Targeted: clients reaching call k (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Targeted: subscribed on call k (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Targeted: success rate of call k (20 values),all equal,all equal,0.0,1e-09,True
+Q1 call number,Targeted: Wilson CI low (20 values; largest relative difference),0.00888144880079538,0.008881448800795402,2.2551405187698492e-17,1e-07,True
+Q1 call cap,Break-even success rate per call,0.05,0.05,0.0,1e-09,True
+Q1 call cap,Suggested call cap: whole list,2.0,2,0.0,1e-09,True
+Q1 call cap,Suggested call cap: targeted list,7.0,7,0.0,1e-09,True
+Q1 call cap,Cautious call cap: targeted list,5.0,5,0.0,1e-09,True
+Q1 call cap,Call cap in use (Assumptions),5.0,5,0.0,1e-09,True
+Q1 call cap,Calls made under the cap (whole list),103800.0,103800,0.0,1e-09,True
+Q1 call cap,Share of recorded calls kept,0.8306924037261116,0.8306924037261116,0.0,1e-09,True
+Q1 call cap,Subscriptions kept (on or before the cap),5036.0,5036,0.0,1e-09,True
+Q1 call cap,Share of subscriptions kept,0.9521648704859141,0.9521648704859141,0.0,1e-09,True
+Q1 net value by cap,"Whole list € per 1,000 (20 values)",all equal,all equal,0.0,1e-09,True
+Q1 net value by cap,"Targeted list € per 1,000 (20 values)",all equal,all equal,0.0,1e-09,True
+Q1 net value by cap,"Targeted list, no cap: calls",15203,15203,0.0,1e-09,True
+Q2 segments,Clients (57 values),all equal,all equal,0.0,1e-09,True
+Q2 segments,Subscribed (57 values),all equal,all equal,0.0,1e-09,True
+Q2 segments,Conversion rate (57 values),all equal,all equal,0.0,1e-09,True
+Q2 segments,CI low (57 values; largest relative difference),0.4022912357578693,0.40229123575786924,5.551115123125783e-17,1e-07,True
+Q2 segments,CI high (57 values; largest relative difference),0.5644125463003322,0.5644125463003323,1.1102230246251565e-16,1e-07,True
+Q2 segments,Lift vs overall (57 values),all equal,all equal,0.0,1e-09,True
+Q2 segments,Conversion of all other clients (57 values),all equal,all equal,0.0,1e-09,True
+Q2 segments,z (vs others) (57 values),all equal,all equal,0.0,1e-07,True
+Q2 segments,p-value (57 values; largest relative difference),0.855736466037599,0.8557364660375992,2.220446049250313e-16,1e-07,True
+Q2 segments,Significant after Bonferroni (57 values),all equal,all equal,0.0,1e-07,True
+Q2 chi-square,Age band: chi-square,1151.1596230213074,1151.1596230213077,1.9751706965405216e-16,1e-07,True
+Q2 chi-square,Age band: df,4,4,0.0,1e-09,True
+Q2 chi-square,Age band: p-value,6.162024175407126e-248,6.162024175406729e-248,3.9696644133184383e-261,1e-06,True
+Q2 chi-square,Age band: Cramér's V,0.15956796910297627,0.1595679691029763,2.7755575615628914e-17,1e-07,True
+Q2 chi-square,Age band: smallest expected count,208.70089137599257,208.70089137599257,0.0,1e-07,True
+Q2 chi-square,Job: chi-square,836.1054877471965,836.1054877471965,0.0,1e-07,True
+Q2 chi-square,Job: df,11,11,0.0,1e-09,True
+Q2 chi-square,Job: p-value,3.3371219449355914e-172,3.337121944935502e-172,8.963286851788757e-186,1e-06,True
+Q2 chi-square,Job: Cramér's V,0.13599047177178863,0.13599047177178863,0.0,1e-07,True
+Q2 chi-square,Job: smallest expected count,33.691623719891176,33.691623719891176,0.0,1e-07,True
+Q2 chi-square,Marital status: chi-square,196.49594565603974,196.49594565603957,8.678563621914739e-16,1e-07,True
+Q2 chi-square,Marital status: df,2,2,0.0,1e-09,True
+Q2 chi-square,Marital status: p-value,2.1450999986789964e-43,2.1450999986791792e-43,1.828072968024489e-56,1e-06,True
+Q2 chi-square,Marital status: Cramér's V,0.06592569856952817,0.06592569856952814,2.7755575615628914e-17,1e-07,True
+Q2 chi-square,Marital status: smallest expected count,609.1398774634491,609.1398774634491,0.0,1e-07,True
+Q2 chi-square,Education: chi-square,238.9235061640762,238.92350616407606,5.947867978064484e-16,1e-07,True
+Q2 chi-square,Education: df,3,3,0.0,1e-09,True
+Q2 chi-square,Education: p-value,1.6266562124072003e-51,1.6266562124072994e-51,9.91099883463679e-65,1e-06,True
+Q2 chi-square,Education: Cramér's V,0.07269547575269045,0.07269547575269042,2.7755575615628914e-17,1e-07,True
+Q2 chi-square,Education: smallest expected count,217.2407821105483,217.2407821105483,0.0,1e-07,True
+Q2 chi-square,Credit in default: chi-square,22.72350213915002,22.72350213915002,0.0,1e-07,True
+Q2 chi-square,Credit in default: df,1,1,0.0,1e-09,True
+Q2 chi-square,Credit in default: p-value,1.87065893430756e-06,1.8706589343075594e-06,6.352747104407253e-22,1e-06,True
+Q2 chi-square,Credit in default: Cramér's V,0.022418965890751305,0.022418965890751305,0.0,1e-07,True
+Q2 chi-square,Credit in default: smallest expected count,95.34261573510871,95.34261573510871,0.0,1e-07,True
+Q2 chi-square,Average yearly balance (€): chi-square,364.16220047818626,364.16220047818626,0.0,1e-07,True
+Q2 chi-square,Average yearly balance (€): df,3,3,0.0,1e-09,True
+Q2 chi-square,Average yearly balance (€): p-value,1.2792579145588245e-78,1.2792579145588113e-78,1.318360061481323e-92,1e-06,True
+Q2 chi-square,Average yearly balance (€): Cramér's V,0.08974812326978229,0.08974812326978229,0.0,1e-07,True
+Q2 chi-square,Average yearly balance (€): smallest expected count,333.0557386476742,333.0557386476742,0.0,1e-07,True
+Q2 chi-square,Housing loan: chi-square,875.6937181054399,875.6937181054402,3.894746600475005e-16,1e-07,True
+Q2 chi-square,Housing loan: df,1,1,0.0,1e-09,True
+Q2 chi-square,Housing loan: p-value,1.8870986488547253e-192,1.887098648854456e-192,2.6942573852185612e-205,1e-06,True
+Q2 chi-square,Housing loan: Cramér's V,0.13917270249816985,0.13917270249816985,0.0,1e-07,True
+Q2 chi-square,Housing loan: smallest expected count,2349.171860830329,2349.171860830329,0.0,1e-07,True
+Q2 chi-square,Personal loan: chi-square,210.19493419602674,210.19493419602674,0.0,1e-07,True
+Q2 chi-square,Personal loan: df,1,1,0.0,1e-09,True
+Q2 chi-square,Personal loan: p-value,1.245480067375988e-47,1.2454800673759935e-47,5.347903754411919e-62,1e-06,True
+Q2 chi-square,Personal loan: Cramér's V,0.06818503472421276,0.06818503472421276,0.0,1e-07,True
+Q2 chi-square,Personal loan: smallest expected count,847.4379243989295,847.4379243989295,0.0,1e-07,True
+Q2 chi-square,Contact channel: chi-square,1035.7142253562924,1035.714225356292,4.390664333397837e-16,1e-07,True
+Q2 chi-square,Contact channel: df,2,2,0.0,1e-09,True
+Q2 chi-square,Contact channel: p-value,1.251738325340368e-225,1.2517383253406373e-225,2.6934554777565532e-238,1e-06,True
+Q2 chi-square,Contact channel: Cramér's V,0.15135539788059027,0.15135539788059024,2.7755575615628914e-17,1e-07,True
+Q2 chi-square,Contact channel: smallest expected count,339.9578421180686,339.9578421180686,0.0,1e-07,True
+Q2 chi-square,Previous-campaign outcome: chi-square,4371.2644966386815,4371.2644966386815,0.0,1e-07,True
+Q2 chi-square,Previous-campaign outcome: df,2,2,0.0,1e-09,True
+Q2 chi-square,Previous-campaign outcome: p-value,0.0,0.0,0.0,1e-06,True
+Q2 chi-square,Previous-campaign outcome: Cramér's V,0.3109435025425568,0.3109435025425568,0.0,1e-07,True
+Q2 chi-square,Previous-campaign outcome: smallest expected count,176.76403972484573,176.76403972484573,0.0,1e-07,True
+Q2 chi-square,Contacted in a previous campaign: chi-square,1264.870780300323,1264.870780300323,0.0,1e-07,True
+Q2 chi-square,Contacted in a previous campaign: df,1,1,0.0,1e-09,True
+Q2 chi-square,Contacted in a previous campaign: p-value,4.868264925585538e-277,4.868264925585778e-277,2.3949811902107225e-290,1e-06,True
+Q2 chi-square,Contacted in a previous campaign: Cramér's V,0.16726343965338664,0.16726343965338664,0.0,1e-07,True
+Q2 chi-square,Contacted in a previous campaign: smallest expected count,965.9435314414634,965.9435314414634,0.0,1e-07,True
+Q2 chi-square,Month of last contact (timing): chi-square,3061.8389384452694,3061.838938445269,1.4852099017245314e-16,1e-07,True
+Q2 chi-square,Month of last contact (timing): df,11,11,0.0,1e-09,True
+Q2 chi-square,Month of last contact (timing): p-value,0.0,0.0,0.0,1e-06,True
+Q2 chi-square,Month of last contact (timing): Cramér's V,0.2602370422991876,0.2602370422991876,0.0,1e-07,True
+Q2 chi-square,Month of last contact (timing): smallest expected count,25.034748180752473,25.034748180752473,0.0,1e-07,True
+Q2 chi-square,Inferred year (timing): chi-square,5638.563556980979,5638.563556980979,0.0,1e-07,True
+Q2 chi-square,Inferred year (timing): df,2,2,0.0,1e-09,True
+Q2 chi-square,Inferred year (timing): p-value,0.0,0.0,0.0,1e-06,True
+Q2 chi-square,Inferred year (timing): Cramér's V,0.3531524174586528,0.3531524174586528,0.0,1e-07,True
+Q2 chi-square,Inferred year (timing): smallest expected count,306.50018800734335,306.50018800734335,0.0,1e-07,True
+Q2 pairwise,Previous outcome: Success vs Not contacted: difference,0.5556801671650953,0.5556801671650953,0.0,1e-09,True
+Q2 pairwise,Previous outcome: Success vs Not contacted: CI low,0.5314087239727582,0.5314087239727582,0.0,1e-07,True
+Q2 pairwise,Previous outcome: Success vs Not contacted: CI high,0.5799516103574324,0.5799516103574324,0.0,1e-07,True
+Q2 pairwise,Previous outcome: Success vs Not contacted: z,66.77003459771873,66.77003459771873,0.0,1e-07,True
+Q2 pairwise,Previous outcome: Success vs Not contacted: p-value,0.0,0.0,0.0,1e-06,True
+Q2 Mantel-Haenszel,Previous outcome: Success vs Not contacted: crude odds ratio,18.202566763801844,18.202566763801844,0.0,1e-07,True
+Q2 Mantel-Haenszel,Previous outcome: Success vs Not contacted: year-adjusted odds ratio,4.9033810529580695,4.9033810529580695,0.0,1e-07,True
+Q2 pairwise,Previous outcome: No success vs Not contacted: difference,0.045841456949683085,0.045841456949683085,0.0,1e-09,True
+Q2 pairwise,Previous outcome: No success vs Not contacted: CI low,0.03711536493991448,0.03711536493991448,0.0,1e-07,True
+Q2 pairwise,Previous outcome: No success vs Not contacted: CI high,0.05456754895945169,0.05456754895945169,0.0,1e-07,True
+Q2 pairwise,Previous outcome: No success vs Not contacted: z,11.611184800251374,11.611184800251374,0.0,1e-07,True
+Q2 pairwise,Previous outcome: No success vs Not contacted: p-value,0.0,3.615705144200929e-31,3.615705144200929e-31,1e-06,True
+Q2 Mantel-Haenszel,Previous outcome: No success vs Not contacted: crude odds ratio,1.58034666335153,1.58034666335153,0.0,1e-07,True
+Q2 Mantel-Haenszel,Previous outcome: No success vs Not contacted: year-adjusted odds ratio,0.6149994842673195,0.6149994842673195,0.0,1e-07,True
+Q2 pairwise,Housing loan: no vs yes: difference,0.09002395253461445,0.09002395253461445,0.0,1e-09,True
+Q2 pairwise,Housing loan: no vs yes: CI low,0.08390196019934552,0.08390196019934552,0.0,1e-07,True
+Q2 pairwise,Housing loan: no vs yes: CI high,0.09614594486988338,0.09614594486988338,0.0,1e-07,True
+Q2 pairwise,Housing loan: no vs yes: z,29.592122568437706,29.592122568437706,0.0,1e-07,True
+Q2 pairwise,Housing loan: no vs yes: p-value,0.0,1.887098648854402e-192,1.887098648854402e-192,1e-06,True
+Q2 Mantel-Haenszel,Housing loan: no vs yes: crude odds ratio,2.4035790438612223,2.4035790438612223,0.0,1e-07,True
+Q2 Mantel-Haenszel,Housing loan: no vs yes: year-adjusted odds ratio,2.0214383174822776,2.0214383174822776,0.0,1e-07,True
+Q2 pairwise,Personal loan: no vs yes: difference,0.05974335845754743,0.05974335845754743,0.0,1e-09,True
+Q2 pairwise,Personal loan: no vs yes: CI low,0.053091427969419944,0.053091427969419944,0.0,1e-07,True
+Q2 pairwise,Personal loan: no vs yes: CI high,0.06639528894567491,0.06639528894567491,0.0,1e-07,True
+Q2 pairwise,Personal loan: no vs yes: z,14.498101054828755,14.498101054828755,0.0,1e-07,True
+Q2 pairwise,Personal loan: no vs yes: p-value,0.0,1.245480067376024e-47,1.245480067376024e-47,1e-06,True
+Q2 Mantel-Haenszel,Personal loan: no vs yes: crude odds ratio,2.0237367174716057,2.0237367174716057,0.0,1e-07,True
+Q2 Mantel-Haenszel,Personal loan: no vs yes: year-adjusted odds ratio,1.537600062403295,1.537600062403295,0.0,1e-07,True
+Q2 pairwise,Age: 60+ vs 30-59: difference,0.2377486706575735,0.2377486706575735,0.0,1e-09,True
+Q2 pairwise,Age: 60+ vs 30-59: CI low,0.21562220400085144,0.21562220400085141,2.7755575615628914e-17,1e-07,True
+Q2 pairwise,Age: 60+ vs 30-59: CI high,0.25987513731429557,0.25987513731429557,0.0,1e-07,True
+Q2 pairwise,Age: 60+ vs 30-59: z,31.470309285133595,31.470309285133595,0.0,1e-07,True
+Q2 pairwise,Age: 60+ vs 30-59: p-value,0.0,2.2143056105579878e-217,2.2143056105579878e-217,1e-06,True
+Q2 Mantel-Haenszel,Age: 60+ vs 30-59: crude odds ratio,4.634109315377595,4.634109315377595,0.0,1e-07,True
+Q2 Mantel-Haenszel,Age: 60+ vs 30-59: year-adjusted odds ratio,1.9042165356409722,1.9042165356409722,0.0,1e-07,True
+Q2 pairwise,Age: 18-29 vs 30-59: difference,0.07741669772498432,0.07741669772498432,0.0,1e-09,True
+Q2 pairwise,Age: 18-29 vs 30-59: CI low,0.06671182677492399,0.06671182677492399,0.0,1e-07,True
+Q2 pairwise,Age: 18-29 vs 30-59: CI high,0.08812156867504464,0.08812156867504464,0.0,1e-07,True
+Q2 pairwise,Age: 18-29 vs 30-59: z,16.978712953663184,16.978712953663184,0.0,1e-07,True
+Q2 pairwise,Age: 18-29 vs 30-59: p-value,0.0,1.1804646454934478e-64,1.1804646454934478e-64,1e-06,True
+Q2 Mantel-Haenszel,Age: 18-29 vs 30-59: crude odds ratio,1.953101986378889,1.953101986378889,0.0,1e-07,True
+Q2 Mantel-Haenszel,Age: 18-29 vs 30-59: year-adjusted odds ratio,1.3442735412078821,1.3442735412078821,0.0,1e-07,True
+Q2 pairwise,"Balance: 1,000-4,999 vs 0-999: difference",0.048188458464556924,0.048188458464556924,0.0,1e-09,True
+Q2 pairwise,"Balance: 1,000-4,999 vs 0-999: CI low",0.040714174885806594,0.040714174885806594,0.0,1e-07,True
+Q2 pairwise,"Balance: 1,000-4,999 vs 0-999: CI high",0.055662742043307255,0.055662742043307255,0.0,1e-07,True
+Q2 pairwise,"Balance: 1,000-4,999 vs 0-999: z",13.412721199274246,13.412721199274246,0.0,1e-07,True
+Q2 pairwise,"Balance: 1,000-4,999 vs 0-999: p-value",0.0,5.093501302675681e-41,5.093501302675681e-41,1e-06,True
+Q2 Mantel-Haenszel,"Balance: 1,000-4,999 vs 0-999: crude odds ratio",1.5399967630747218,1.5399967630747218,0.0,1e-07,True
+Q2 Mantel-Haenszel,"Balance: 1,000-4,999 vs 0-999: year-adjusted odds ratio",1.4148068510868905,1.4148068510868905,0.0,1e-07,True
+Q2 pairwise,Balance: Negative vs 0-999: difference,-0.04967387687695726,-0.04967387687695726,0.0,1e-09,True
+Q2 pairwise,Balance: Negative vs 0-999: CI low,-0.05787300381565935,-0.05787300381565935,0.0,1e-07,True
+Q2 pairwise,Balance: Negative vs 0-999: CI high,-0.04147474993825517,-0.04147474993825517,0.0,1e-07,True
+Q2 pairwise,Balance: Negative vs 0-999: z,-9.54383412438216,-9.54383412438216,0.0,1e-07,True
+Q2 pairwise,Balance: Negative vs 0-999: p-value,0.0,1.3764707479997685e-21,1.3764707479997685e-21,1e-06,True
+Q2 Mantel-Haenszel,Balance: Negative vs 0-999: crude odds ratio,0.5010490328836285,0.5010490328836285,0.0,1e-07,True
+Q2 Mantel-Haenszel,Balance: Negative vs 0-999: year-adjusted odds ratio,0.6951818854955395,0.6951818854955395,0.0,1e-07,True
+Q2 pairwise,Credit default: no vs yes: difference,0.05415739659296116,0.05415739659296116,0.0,1e-09,True
+Q2 pairwise,Credit default: no vs yes: CI low,0.03711186810819318,0.03711186810819318,0.0,1e-07,True
+Q2 pairwise,Credit default: no vs yes: CI high,0.07120292507772914,0.07120292507772914,0.0,1e-07,True
+Q2 pairwise,Credit default: no vs yes: z,4.766917467205618,4.766917467205618,0.0,1e-07,True
+Q2 pairwise,Credit default: no vs yes: p-value,1.8706589341999091e-06,1.8706589343075603e-06,1.0765111133244354e-16,1e-06,True
+Q2 Mantel-Haenszel,Credit default: no vs yes: crude odds ratio,1.9623305969548213,1.9623305969548213,0.0,1e-07,True
+Q2 Mantel-Haenszel,Credit default: no vs yes: year-adjusted odds ratio,1.1731975598706708,1.1731975598706708,0.0,1e-07,True
+Q2 pairwise,Contact channel: cellular vs telephone: difference,0.014983911698650348,0.014983911698650348,0.0,1e-09,True
+Q2 pairwise,Contact channel: cellular vs telephone: CI low,0.0019360033299674877,0.0019360033299674843,3.469446951953614e-18,1e-07,True
+Q2 pairwise,Contact channel: cellular vs telephone: CI high,0.028031820067333207,0.028031820067333214,6.938893903907228e-18,1e-07,True
+Q2 pairwise,Contact channel: cellular vs telephone: z,2.170582362740657,2.170582362740657,0.0,1e-07,True
+Q2 pairwise,Contact channel: cellular vs telephone: p-value,0.029962756506797028,0.029962756506797035,6.938893903907228e-18,1e-06,True
+Q2 Mantel-Haenszel,Contact channel: cellular vs telephone: crude odds ratio,1.1312269739144036,1.1312269739144036,0.0,1e-07,True
+Q2 Mantel-Haenszel,Contact channel: cellular vs telephone: year-adjusted odds ratio,1.240136634661799,1.240136634661799,0.0,1e-07,True
+Timing,2008: clients,27729,27729,0.0,1e-09,True
+Timing,2008: conversion,0.05052472141079736,0.05052472141079736,0.0,1e-09,True
+Timing,2008: calls per client,3.1864474016372752,3.1864474016372752,0.0,1e-09,True
+Timing,2009: clients,14862,14862,0.0,1e-09,True
+Timing,2009: conversion,0.17063652267527923,0.17063652267527923,0.0,1e-09,True
+Timing,2009: calls per client,2.130265105638541,2.130265105638541,0.0,1e-09,True
+Timing,2010: clients,2620,2620,0.0,1e-09,True
+Timing,2010: conversion,0.516030534351145,0.516030534351145,0.0,1e-09,True
+Timing,2010: calls per client,1.8851145038167938,1.8851145038167938,0.0,1e-09,True
+Timing,Year-month clients (30 values),all equal,all equal,0.0,1e-09,True
+Timing,Year-month conversion (30 values),all equal,all equal,0.0,1e-09,True
+Timing,Correlation ln(clients) vs conversion,-0.6886259747283298,-0.6886259747283302,4.440892098500626e-16,1e-07,True
+Q3 targeting cells,Clients (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Subscribed (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Conversion (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Train clients (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Train conversion (score) (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Test clients (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Test subscribed (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Calls within cap (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Subscriptions within cap (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Expected value per client (€) (18 values; largest relative difference),0.6422018348623872,0.6422018348623854,1.887379141862766e-15,1e-09,True
+Q3 targeting cells,Decision (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Rank by train score (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Recorded calls (no cap) (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Train expected value per client (€) (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Decision from train rows (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Clients 2008-2009 (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Conversion 2008-2009 (score) (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Clients 2010 (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,Subscribed 2010 (18 values),all equal,all equal,0.0,1e-09,True
+Q3 targeting cells,"Wilson CI low, cell 1",0.6155702956159883,0.6155702956159883,0.0,1e-07,True
+Q3 ranking,Hold-out AUC,0.6959909557622336,0.6959909557622336,0.0,1e-07,True
+Q3 ranking,Hold-out share of subscriptions in top X%,0.5508075821799594,0.5508075821799594,0.0,1e-07,True
+Q3 ranking,Hold-out AUC: rank-sum formula equals trapezoid,0.6959909557622336,0.6959909557622336,0.0,1e-07,True
+Q3 ranking,Within-year hold-out AUC 2008,0.540825909101379,0.540825909101379,0.0,1e-07,True
+Q3 ranking,Within-year hold-out AUC 2009,0.6704405549634038,0.6704405549634038,0.0,1e-07,True
+Q3 ranking,Within-year hold-out AUC 2010,0.6488733488733489,0.6488733488733488,1.1102230246251565e-16,1e-07,True
+Q3 targeting cells,Year-adjusted lift (18 values; largest relative difference),1.7028628075335188,1.7028628075335184,2.607897758324382e-16,1e-09,True
+Q3 targeting cells,Timing check (18 values),all equal,all equal,0.0,1e-07,True
+Q3 targeting cells,Timing-sensitive cells,6,6,0.0,1e-09,True
+Q3 ranking,AUC on later period,0.6501639701902078,0.6501639701902078,0.0,1e-07,True
+Q3 ranking,Later-period share of subscriptions in top X%,0.4397125218045627,0.4397125218045627,0.0,1e-07,True
+Q3 policies,"A. net value per 1,000",-2120.7228329388863,-2120.7228329388863,0.0,1e-09,True
+Q3 policies,"B. net value per 1,000",-340.6250691203468,-340.6250691203468,0.0,1e-09,True
+Q3 policies,"C. net value per 1,000",3459.445710114795,3459.445710114795,0.0,1e-09,True
+Q3 policies,C. share of clients called,0.1561788060427772,0.1561788060427772,0.0,1e-09,True
+Q3 policies,C. share of subscriptions kept,0.4261675174891284,0.4261675174891284,0.0,1e-09,True
+Q3 policies,"Hold-out A. net value per 1,000",-2365.2584236525845,-2365.2584236525845,0.0,1e-09,True
+Q3 policies,"Hold-out C. net value per 1,000",3223.1069822310697,3223.1069822310697,0.0,1e-09,True
+Q4 scenarios,Base: Break-even success rate per call,0.05,0.05,0.0,1e-09,True
+Q4 scenarios,Base: Suggested call cap: whole list,2.0,2,0.0,1e-09,True
+Q4 scenarios,Base: Suggested call cap: targeted list,7.0,7,0.0,1e-09,True
+Q4 scenarios,Base: Cautious call cap: targeted list,5.0,5,0.0,1e-09,True
+Q4 scenarios,Base: Cells worth calling (of 18),14.0,14,0.0,1e-09,True
+Q4 scenarios,Base: Share of clients called (policy C),0.1561788060427772,0.1561788060427772,0.0,1e-09,True
+Q4 scenarios,Base: Share of subscriptions kept (policy C),0.4261675174891284,0.4261675174891284,0.0,1e-09,True
+Q4 scenarios,"Base: Net value per 1,000 clients: call everyone, no cap (€)",-2120.7228329388863,-2120.7228329388863,0.0,1e-09,True
+Q4 scenarios,"Base: Net value per 1,000 clients: policy C (€)",3459.445710114795,3459.445710114795,0.0,1e-09,True
+Q4 scenarios,"Base: Value added by policy C per 1,000 clients (€)",5580.168543053682,5580.168543053682,0.0,1e-09,True
+Q4 scenarios,Optimistic: Break-even success rate per call,0.021333333333333333,0.021333333333333333,0.0,1e-09,True
+Q4 scenarios,Optimistic: Suggested call cap: whole list,5.0,5,0.0,1e-09,True
+Q4 scenarios,Optimistic: Suggested call cap: targeted list,5.0,5,0.0,1e-09,True
+Q4 scenarios,Optimistic: Cautious call cap: targeted list,4.0,4,0.0,1e-09,True
+Q4 scenarios,Optimistic: Cells worth calling (of 18),18.0,18,0.0,1e-09,True
+Q4 scenarios,Optimistic: Share of clients called (policy C),1.0,1.0,0.0,1e-09,True
+Q4 scenarios,Optimistic: Share of subscriptions kept (policy C),0.9521648704859141,0.9521648704859141,0.0,1e-09,True
+Q4 scenarios,"Optimistic: Net value per 1,000 clients: call everyone, no cap (€)",10879.288226316603,10879.288226316603,0.0,1e-09,True
+Q4 scenarios,"Optimistic: Net value per 1,000 clients: policy C (€)",11701.798234942824,11701.798234942824,0.0,1e-09,True
+Q4 scenarios,"Optimistic: Value added by policy C per 1,000 clients (€)",822.510008626221,822.510008626221,0.0,1e-09,True
+Q4 scenarios,Pessimistic: Break-even success rate per call,0.10666666666666667,0.10666666666666667,0.0,1e-09,True
+Q4 scenarios,Pessimistic: Suggested call cap: whole list,0.0,0,0.0,1e-09,True
+Q4 scenarios,Pessimistic: Suggested call cap: targeted list,4.0,4,0.0,1e-09,True
+Q4 scenarios,Pessimistic: Cautious call cap: targeted list,3.0,3,0.0,1e-09,True
+Q4 scenarios,Pessimistic: Cells worth calling (of 18),11.0,11,0.0,1e-09,True
+Q4 scenarios,Pessimistic: Share of clients called (policy C),0.14109398155316183,0.14109398155316183,0.0,1e-09,True
+Q4 scenarios,Pessimistic: Share of subscriptions kept (policy C),0.40858385328039326,0.40858385328039326,0.0,1e-09,True
+Q4 scenarios,"Pessimistic: Net value per 1,000 clients: call everyone, no cap (€)",-10002.648691690074,-10002.648691690074,0.0,1e-09,True
+Q4 scenarios,"Pessimistic: Net value per 1,000 clients: policy C (€)",1051.3868306385614,1051.3868306385614,0.0,1e-09,True
+Q4 scenarios,"Pessimistic: Value added by policy C per 1,000 clients (€)",11054.035522328635,11054.035522328635,0.0,1e-09,True
+Q4 grids,grid_net_value (81 values),all equal,all equal,0.0,1e-09,True
+Q4 grids,grid_share_called (81 values),all equal,all equal,0.0,1e-09,True
+Q4 grids,grid_call_cap (81 values),all equal,all equal,0.0,1e-09,True
+Q4 grids,grid_value_added (81 values),all equal,all equal,0.0,1e-09,True
+Q4 grids,Combinations where policy C >= call everyone,77,77,0.0,1e-09,True
+Q4 grids,Lowest share worth calling,0.0334210700935613,0.0334210700935613,0.0,1e-09,True
+Q4 grids,Highest share worth calling,1,1.0,0.0,1e-09,True
+Q4 one-way,"Net value per 1,000 under policy C by multiplier (5 values)",all equal,all equal,0.0,1e-09,True
+Data quality,Rows in Data,45211,45211,0.0,1e-09,True
+Data quality,Subscriptions (y = yes),5289,5289,0.0,1e-09,True
+Data quality,pdays = -1 (never contacted before),36954,36954,0.0,1e-09,True
+Data quality,poutcome 'unknown' but contacted before,5,5,0.0,1e-09,True
+Data quality,duration = 0 seconds,3,3,0.0,1e-09,True
+Data quality,Negative average balance,3766,3766,0.0,1e-09,True
+Data quality,Rows in Train split,31648,31648,0.0,1e-09,True
+Data quality,All workbook rule checks pass,True,True,0.0,1e-07,True
+Leakage,Conversion by call-duration band (5 values),all equal,all equal,0.0,1e-09,True

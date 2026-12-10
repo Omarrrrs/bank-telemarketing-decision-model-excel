@@ -1,0 +1,20 @@
+Column,Kind,Rows,Blank cells,'unknown' labels,Min,Max,Mean,Used for targeting?
+row_id,numeric,45211,0,0,1,45211,22606,Split only
+inferred_year,numeric,45211,0,0,2008,2010,2008.444626307757,No (timing; derived)
+age,numeric,45211,0,0,18,95,40.93621021432837,Yes (age group)
+job,categorical,45211,0,288,-,-,-,Segment description
+marital,categorical,45211,0,0,-,-,-,Segment description
+education,categorical,45211,0,1857,-,-,-,Segment description
+default,categorical,45211,0,0,-,-,-,Segment description
+balance,numeric,45211,0,0,-8019,102127,1362.2720576850766,Segment description
+housing,categorical,45211,0,0,-,-,-,Yes
+loan,categorical,45211,0,0,-,-,-,Segment description
+contact,categorical,45211,0,13020,-,-,-,No (bank's channel)
+day,numeric,45211,0,0,1,31,15.80641879188693,No (timing)
+month,categorical,45211,0,0,-,-,-,No (timing)
+duration,numeric,45211,0,0,0,4918,258.1630797814691,NO - known only after the call
+campaign,numeric,45211,0,0,1,63,2.763840658246887,Call-cap analysis
+pdays,numeric,45211,0,0,-1,871,40.19782796222158,Yes (sentinel -1)
+previous,numeric,45211,0,0,0,275,0.5803233726305546,Segment description
+poutcome,categorical,45211,0,36959,-,-,-,Yes (previous outcome)
+y,categorical,45211,0,0,-,-,-,Outcome

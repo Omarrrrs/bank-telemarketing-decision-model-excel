@@ -1,0 +1,36 @@
+KPI,Value,Definition
+Clients contacted,45211,Rows in bank-full.csv (client contacted in a campaign)
+Subscriptions,5289,Rows with y = yes
+Conversion rate,0.11698480458295547,Subscriptions ÷ clients
+Recorded calls,124956,"Sum of campaign (calls in the current campaign, incl. last)"
+Calls per subscription,23.625638116846286,Recorded calls ÷ subscriptions
+Success rate per call,0.042326899068472104,Subscriptions ÷ recorded calls
+Success rate of call 1: whole list,0.05664550662449404,Subscribed on call 1 ÷ clients reaching call 1
+Success rate of call 4: whole list,0.032880406596826055,Subscribed on call 4 ÷ clients reaching call 4
+Success rate of call 1: targeted list,0.17802011046593966,"Same, clients in cells marked 'Call'"
+Success rate of call 4: targeted list,0.0989247311827957,"Same, clients in cells marked 'Call'"
+Suggested call cap: whole list,2,Last call whose whole-list success rate clears break-even
+Suggested call cap: targeted list,7,Same rule within the targeted cells
+Cautious call cap: targeted list,5,95 % lower bound clears break-even
+Call cap in use,5,Assumptions sheet
+Share of subscriptions kept by the cap (whole list),0.9521648704859141,Subscribed on or before the cap ÷ all
+Share of calls kept by the cap (whole list),0.8306924037261116,"Σ min(campaign, cap) ÷ recorded calls"
+Hold-out AUC,0.6959909557622336,Area under ROC of the 18-cell ranking on test rows
+Share of hold-out subscriptions in top X%,0.5508075821799594,Cumulative gains at TopShare
+Lift at top X%,1.8360252739331981,Captured share ÷ called share
+AUC on 2010 rows (scored on 2008-09),0.6501639701902078,Ranking stability over time
+Within-year hold-out AUC: 2008,0.540825909101379,"Rank-sum AUC, test rows of 2008"
+Within-year hold-out AUC: 2009,0.6704405549634038,"Rank-sum AUC, test rows of 2009"
+Within-year hold-out AUC: 2010,0.6488733488733489,"Rank-sum AUC, test rows of 2010"
+Timing-sensitive cell decisions,6,Year-adjusted lift points the other way
+"Net value per 1,000 clients: call everyone",-2120.7228329388863,Hypothetical; policy A
+"Net value per 1,000 clients: call everyone with cap",-340.6250691203468,Hypothetical; policy B
+"Net value per 1,000 clients: targeted with cap",3459.445710114795,Hypothetical; policy C
+"Hold-out net value per 1,000: call everyone",-2365.2584236525845,Test rows only
+"Hold-out net value per 1,000: cells chosen on train",3223.1069822310697,Test rows only
+Cells worth calling,14,Cells with positive expected value per client
+Conversion 2008 (inferred year),0.05052472141079736,Timing sheet
+Conversion 2010 (inferred year),0.516030534351145,Timing sheet
+Year-adjusted odds ratio: previous success,4.9033810529580695,"Mantel-Haenszel, Statistical Tests"
+Break-even success rate per call,0.05,Cost ÷ (value × multiplier)
+Data-quality checks passed,17 of 17,Data Quality sheet

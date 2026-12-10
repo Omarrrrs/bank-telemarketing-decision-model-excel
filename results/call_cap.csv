@@ -1,0 +1,12 @@
+Call-cap result (active scenario),Value,Definition
+Break-even success rate per call,0.05,Cost ÷ (value × multiplier)
+Suggested call cap: whole list,2.0,Calls 1..cap all have expected value ≥ 0 (all clients)
+Suggested call cap: targeted list,7.0,"Same rule, clients in cells marked 'Call' (Targeting)"
+Cautious call cap: targeted list,5.0,Calls 1..cap clear break-even even at the 95% lower bound
+Call cap in use (Assumptions),5.0,Decision input
+Calls made under the cap (whole list),103800.0,"Σ min(campaign, cap)"
+Share of recorded calls kept,0.8306924037261116,Calls under cap ÷ all calls
+Subscriptions kept (on or before the cap),5036.0,y = yes and campaign ≤ cap
+Share of subscriptions kept,0.9521648704859141,Assumes later calls would not be replaced
+Calls saved,21156.0,Recorded calls above the cap
+Success rate of calls above the cap,0.01195878237852146,Subscriptions lost ÷ calls saved

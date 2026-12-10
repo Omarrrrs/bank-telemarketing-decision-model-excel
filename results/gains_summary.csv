@@ -1,0 +1,5 @@
+metric,value
+"AUC of the cell ranking (0.5 = random, 1 = perfect)",0.6959909557622336
+Share of clients called (from Assumptions),0.3
+Share of hold-out subscriptions captured (linear within a cell),0.5508075821799594
+Lift at that share (captured ÷ called),1.8360252739331981

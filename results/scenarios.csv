@@ -1,0 +1,14 @@
+Measure,Base,Optimistic,Pessimistic
+Cost per call (€),5.0,4.0,6.0
+Value per subscription (€),100.0,150.0,75.0
+Conversion multiplier,1.0,1.25,0.75
+Break-even success rate per call,0.05,0.021333333333333333,0.10666666666666667
+Suggested call cap: whole list,2.0,5.0,0.0
+Suggested call cap: targeted list,7.0,5.0,4.0
+Cautious call cap: targeted list,5.0,4.0,3.0
+Cells worth calling (of 18),14.0,18.0,11.0
+Share of clients called (policy C),0.1561788060427772,1.0,0.14109398155316183
+Share of subscriptions kept (policy C),0.4261675174891284,0.9521648704859141,0.40858385328039326
+"Net value per 1,000 clients: call everyone, no cap (€)",-2120.7228329388863,10879.288226316603,-10002.648691690074
+"Net value per 1,000 clients: policy C (€)",3459.445710114795,11701.798234942824,1051.3868306385614
+"Value added by policy C per 1,000 clients (€)",5580.168543053682,822.510008626221,11054.035522328635
