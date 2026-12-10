@@ -1,0 +1,10 @@
+# Python 3.12. Microsoft Excel (macOS or Windows) is needed to recalculate the workbook.
+matplotlib==3.10.0
+numpy==2.2.3
+openpyxl==3.1.5
+pandas==2.2.3
+pymupdf==2.0
+pytest==9.2.0
+scikit-learn==1.6.1
+scipy==1.15.2
+statsmodels==0.14.6
